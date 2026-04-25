@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="images/icon.jpeg" type="image/x-icon" rel="icon" />
+    <title>MacBook Pro 16" | LaptopMarket</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">LaptopMarket</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="signin.html">Login</a>
+            <a href="cart.html">
+                Cart 🛒 (<span id="cart-count">0</span>)
+            </a>
+        </div>
+    </nav>
+
+    <section class="product-page">
+
+        <div class="product-image">
+            <img src="images/lap1.jpg" alt="MacBook Pro 16-inch">
+        </div>
+
+        <div class="product-details">
+
+            <h1>MacBook Pro 16"</h1>
+
+            <div class="rating">⭐⭐⭐⭐⭐</div>
+
+            <p class="price">$2499</p>
+
+            <p>
+                The ultimate pro laptop. Experience mind-blowing performance for your most demanding workflows, paired with amazing battery life and a stunning Liquid Retina XDR display.
+            </p>
+
+            <ul>
+                <li>Processor: Apple M3 Pro</li>
+                <li>RAM: 36GB Unified Memory</li>
+                <li>Storage: 1TB SSD</li>
+                <li>Display: 16.2" Liquid Retina XDR</li>
+            </ul>
+
+            <div class="actions">
+                <button class="btn add-to-cart" data-name="MacBook Pro 16" data-price="2499"
+                    data-image="images/lap1.jpg">
+                    Add to Cart 🛒
+                </button>
+
+<button class="btn" 
+        onclick="buyNow('MacBook Pro 16', 2499, 'images/lap1.jpg')">
+    Buy Now 💳
+</button>
+            </div>
+
+        </div>
+
+        <div class="buy-box">
+            <h3>Buy Now</h3>
+            <p><strong>Price:</strong> $2499</p>
+            <p>Free Delivery 🚚</p>
+
+            <!-- <a href="checkout.html" class="btn">Proceed to Checkout</a> -->
+        </div>
+
+    </section>
+
+</body>
+
+</html>

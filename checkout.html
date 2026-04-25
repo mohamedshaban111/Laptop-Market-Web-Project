@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="images/icon.jpeg" type="image/x-icon" rel="icon" />
+    <title>Checkout | LaptopMarket</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js"></script>
+
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2 class="logo">LaptopMarket</h2>
+        <div>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="signin.html">Login</a>
+            <a href="cart.html">
+                Cart 🛒 (<span id="cart-count">0</span>)
+            </a>
+        </div>
+    </nav>
+
+    <section class="checkout-hero">
+        <h1>Checkout 🛒</h1>
+        <p>Complete your order</p>
+    </section>
+
+    <section class="checkout-section">
+
+        <div class="checkout-form-box">
+            <h2>Billing Details</h2>
+
+            <form action="confirmation.html">
+
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="Address" required>
+                <input type="text" placeholder="Phone Number" required>
+
+                <select required>
+                    <option value="">Payment Method</option>
+                    <option>Cash on Delivery</option>
+                    <option>Credit Card</option>
+                </select>
+
+                <button class="btn">Confirm Order</button>
+
+            </form>
+        </div>
+
+        <div class="order-summary">
+            <h2>Order Summary</h2>
+
+            <div id="checkout-items"></div>
+
+            <hr>
+
+            <h3 id="checkout-total"></h3>
+        </div>
+
+    </section>
+
+</body>
+
+</html>
