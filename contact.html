@@ -41,7 +41,9 @@
                 <input type="email" placeholder="Your Email" required>
                 <textarea placeholder="Your Message" rows="5" required></textarea>
 
-                <button class="btn">Send Message</button>
+                <button type="submit" class="btn" onclick="if(this.form.checkValidity()) { alert('Thank you! Your message has been sent. ✅'); setTimeout(() => { this.form.reset(); }, 10); }">
+                Send Message
+                </button>
             </form>
         </div>
 

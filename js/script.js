@@ -204,6 +204,8 @@ document.addEventListener("DOMContentLoaded", function () {
     if (cart.length === 0) {
       container.innerHTML = "<p>Your cart is empty 💻🛒</p>";
       totalEl.innerText = "Total: $0";
+      let confirmBtn = document.getElementById("confirm-btn");
+      if (confirmBtn) confirmBtn.disabled = true;
       return;
     }
 
